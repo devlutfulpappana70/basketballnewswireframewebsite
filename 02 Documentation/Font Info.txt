@@ -1,0 +1,6 @@
+
+Before you use this template, you must install the fonts.
+
+Font link :
+
+https://fonts.google.com/specimen/Open+Sans
